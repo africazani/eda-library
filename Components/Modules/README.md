@@ -2,6 +2,8 @@
 
 # Modules
 
+[KiCad 9](../../KiCad/README.md)
+
 [First-time setup](../../Library-Info/README.md) · [All five symbols](Shared/Schematic/Modules.SchLib) · [Pin data](catalog.json)
 
 Choose the board by connector layout and pin count. Click its name for orientation, pin numbers and dimensions. Install either the individual symbol or the shared library. Installing both creates duplicate names. Add the PcbLib for each board you use.

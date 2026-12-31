@@ -4,6 +4,8 @@
 
 # مقاومت محوری خوابیده · 27.94 mm · 5 W
 
+[KiCad 9](../../../KiCad/README.fa.md) · نام نماد برای جست‌وجو — `R_Axial_P27.94mm_5W`
+
 [آموزش نصب و رفع اشکال](../../../Library-Info/README.fa.md) · [دریافت نماد مشترک](../Shared/Schematic/Resistor.SchLib)
 
 ### چطور از این مدل استفاده کنم؟

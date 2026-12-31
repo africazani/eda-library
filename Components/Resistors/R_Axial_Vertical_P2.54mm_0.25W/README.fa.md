@@ -4,6 +4,8 @@
 
 # مقاومت محوری ایستاده · 2.54 mm · 0.25 W
 
+[KiCad 9](../../../KiCad/README.fa.md) · نام نماد برای جست‌وجو — `R_Axial_Vertical_P2.54mm_0.25W`
+
 [آموزش نصب و رفع اشکال](../../../Library-Info/README.fa.md) · [دریافت نماد مشترک](../Shared/Schematic/Resistor.SchLib)
 
 ### چطور از این مدل استفاده کنم؟

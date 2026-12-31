@@ -2,6 +2,8 @@
 
 # PCM5102A · I²S stereo DAC
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `PCM5102A_DAC_Module`
+
 [First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
 This stereo digital-to-analog converter uses a 3.5 mm jack and two groups of pins at 2.54 mm pitch. J1 uses pads 1–9 and J2 uses 10–15.

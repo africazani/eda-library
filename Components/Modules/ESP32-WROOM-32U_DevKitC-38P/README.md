@@ -2,6 +2,8 @@
 
 # ESP32-DevKitC V4 · ESP32-WROOM-32U
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `ESP32-DevKitC-38P`
+
 [First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
 This development board uses two 19-pin rows with 2.54 mm pitch and 25.40 mm between rows. Check for Micro-USB and an external antenna connector.

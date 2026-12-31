@@ -4,6 +4,8 @@
 
 # مقاومت محوری خوابیده · 17.78 mm · 1 W
 
+[KiCad 9](../../../KiCad/README.fa.md) · نام نماد برای جست‌وجو — `R_Axial_P17.78mm_1W`
+
 [آموزش نصب و رفع اشکال](../../../Library-Info/README.fa.md) · [دریافت نماد مشترک](../Shared/Schematic/Resistor.SchLib)
 
 ### چطور از این مدل استفاده کنم؟

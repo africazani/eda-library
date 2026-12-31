@@ -2,9 +2,11 @@
 
 # EDA Library
 
+[Get the KiCad 9 libraries and installation guide](KiCad/README.md)
+
 [Start here — place your first part in Altium](Library-Info/README.md)
 
-Practice moving a resistor from schematic to board, or choose a module by pin count and orientation. These two categories currently provide Altium libraries and STEP models. Other categories are being populated.
+Practice moving a resistor from schematic to board, or choose a module by pin count and orientation. These two categories currently provide Altium libraries, native KiCad 9 libraries and STEP models. Other categories are being populated.
 
 [Axial resistor dimensions](Components/Resistors/) · [Module symbols and mounting options](Components/Modules/)
 
@@ -51,7 +53,6 @@ Each part lives in its own folder inside its category:
 Components/<Category>/<Part-Name>/
 ├── Schematic/ (.SchLib)
 ├── Footprint/ (.PcbLib)
-├── KiCad/     (.kicad_sym, .kicad_mod)
 ├── STEP/      (.step – works in any CAD/EDA tool)
 └── preview.png
 ```

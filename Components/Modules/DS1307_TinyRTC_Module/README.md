@@ -2,6 +2,8 @@
 
 # Tiny RTC · DS1307 + AT24C32
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `TinyRTC_DS1307_ComponentsUp` · `TinyRTC_DS1307_BatteryUp`
+
 [First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
 This clock board has two rows of 7 and 5 pins at 2.54 mm pitch. Choose which face must remain accessible. BatteryUp exposes the cell. ComponentsUp puts the holder underneath, so check the gap below the module.

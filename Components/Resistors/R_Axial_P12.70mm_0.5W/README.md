@@ -2,6 +2,8 @@
 
 # Horizontal axial resistor · 12.7 mm · 0.5W
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `R_Axial_P12.70mm_0.5W`
+
 [Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_P12.70mm_0.5W.PcbLib) · [3D model](STEP/R_Axial_P12.70mm_0.5W.step) · [Compare sizes](../)
 
 The original STEP name includes 4.7M. Set the resistance in the schematic. Bend centers at X = ±5.35 mm give 2 × (5.35 + 1) = 12.7 mm. The height field is zero. Use the model and a real part for clearance checks.

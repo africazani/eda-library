@@ -2,6 +2,8 @@
 
 # Vertical axial resistor · 2.54 mm · 0.25W
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `R_Axial_Vertical_P2.54mm_0.25W`
+
 [Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_Vertical_P2.54mm_0.25W.PcbLib) · [3D model](STEP/R_Axial_Vertical_P2.54mm_0.25W.step) · [Compare sizes](../)
 
 This 100 mil version has its origin away from pad 1. The 150 mil version shares its internal name and has larger holes. The lead axes in STEP lie at Y = -2.54 and 0.0 mm. The height field is zero. Use the model and a real part for clearance checks.

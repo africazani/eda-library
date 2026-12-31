@@ -4,9 +4,11 @@
 
 # کتابخانه EDA
 
+[آموزش و دانلود کتابخانهٔ KiCad 9](KiCad/README.fa.md)
+
 [از اینجا شروع کنید — اولین قطعه در Altium](Library-Info/README.fa.md)
 
-برای تمرین، یک مقاومت را از شماتیک به برد منتقل کنید. برای انتخاب ماژول، تعداد پایه‌ها و جهت نصب را بررسی کنید. فعلاً برای این دو دسته فایل‌های Altium و مدل‌های STEP موجود است. سایر دسته‌ها به‌تدریج تکمیل می‌شوند.
+برای تمرین، یک مقاومت را از شماتیک به برد منتقل کنید. برای انتخاب ماژول، تعداد پایه‌ها و جهت نصب را بررسی کنید. فعلاً برای این دو دسته فایل‌های Altium، کتابخانهٔ بومی KiCad 9 و مدل‌های STEP موجود است. سایر دسته‌ها به‌تدریج تکمیل می‌شوند.
 
 [راهنمای انتخاب مقاومت‌های محوری](Components/Resistors/README.fa.md) · [شماتیک و حالت‌های نصب ماژول‌ها](Components/Modules/README.fa.md)
 
@@ -59,7 +61,6 @@
 Components/<Category>/<Part-Name>/
 ├── Schematic/ (.SchLib)
 ├── Footprint/ (.PcbLib)
-├── KiCad/     (.kicad_sym, .kicad_mod)
 ├── STEP/      (.step – works in any CAD/EDA tool)
 └── preview.png
 ```

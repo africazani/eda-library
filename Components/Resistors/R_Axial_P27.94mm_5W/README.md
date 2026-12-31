@@ -2,6 +2,8 @@
 
 # Horizontal axial resistor · 27.94 mm · 5W
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `R_Axial_P27.94mm_5W`
+
 [Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_P27.94mm_5W.PcbLib) · [3D model](STEP/R_Axial_P27.94mm_5W.step) · [Compare sizes](../)
 
 This horizontal cement resistor uses two pads. The archived variant with an extra pad 0 is excluded. The lead axes in STEP lie at X = -13.97 and 13.97 mm. The height field is zero. Use the model and a real part for clearance checks.

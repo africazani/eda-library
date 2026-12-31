@@ -2,6 +2,8 @@
 
 # microSD · SPI · 74LVC125A + AMS1117-3.3
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `MicroSD_Card_Adapter`
+
 [First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
 The SPI card adapter lies parallel to the host PCB. Its straight male header sits under the board in one row of six pins at 2.54 mm pitch.

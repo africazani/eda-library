@@ -2,6 +2,8 @@
 
 # Horizontal axial resistor · 10.16 mm · 0.25W
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `R_Axial_P10.16mm_0.25W`
+
 [Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_P10.16mm_0.25W.PcbLib) · [3D model](STEP/R_Axial_P10.16mm_0.25W.step) · [Compare sizes](../)
 
 The library height is 5.33 mm. The bend centers are at X = ±4.58 mm, so the formed pitch is 2 × (4.58 + 0.5) = 10.16 mm.

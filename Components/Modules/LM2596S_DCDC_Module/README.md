@@ -2,6 +2,8 @@
 
 # HW-411 · LM2596S-ADJ
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `LM2596S_DCDC_Module`
+
 [First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
 The HW-411 step-down board uses four terminals on a 40.2 × 17.6 mm rectangle. The mounted model has one straight pin and a 2.5 mm spacer per terminal.

@@ -2,6 +2,8 @@
 
 # Horizontal axial resistor · 17.78 mm · 1W
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `R_Axial_P17.78mm_1W`
+
 [Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_P17.78mm_1W.PcbLib) · [3D model](STEP/R_Axial_P17.78mm_1W.step) · [Compare sizes](../)
 
 The STEP name includes 1.2w. The 1 W label comes from the footprint. Check body size and rating independently. The lead axes in STEP lie at Y = -2.89 and 14.89 mm. The height field is zero. Use the model and a real part for clearance checks.

@@ -4,6 +4,8 @@
 
 # ESP32-DevKitC V4 · ESP32-WROOM-32U
 
+[KiCad 9](../../../KiCad/README.fa.md) · نام نماد برای جست‌وجو — `ESP32-DevKitC-38P`
+
 [آموزش نصب و رفع اشکال](../../../Library-Info/README.fa.md) · [مقایسهٔ ماژول‌ها](../README.fa.md)
 
 دو ردیف ۱۹ پایه با گام ۲٫۵۴ و فاصلهٔ ردیف ۲۵٫۴ میلی‌متر. مدل دارای کانکتور آنتن خارجی و Micro-USB است.

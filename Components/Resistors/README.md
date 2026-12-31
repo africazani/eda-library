@@ -2,6 +2,8 @@
 
 # Axial resistors
 
+[KiCad 9](../../KiCad/README.md)
+
 [First-time setup](../../Library-Info/README.md) · [Symbol and assignment](Shared/) · [Download SchLib](Shared/Schematic/Resistor.SchLib) · [Catalog](catalog.json)
 
 ## Which package fits?

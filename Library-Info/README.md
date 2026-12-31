@@ -48,7 +48,7 @@ Open each file on GitHub and click **Download raw file**. Alternatively use **Co
 
 ## Using KiCad
 
-These resistor and module folders supply Altium files and STEP models. A STEP file provides geometry only. If a part includes native KiCad files, register its `.kicad_sym` in the symbol library manager and the `.pretty` folder containing `.kicad_mod` in the footprint library manager. In footprint properties select the STEP under **3D Models** and verify position and rotation.
+[Install the KiCad 9 libraries, choose a variant and troubleshoot](../KiCad/README.md)
 
 ## Official instructions
 

@@ -2,6 +2,8 @@
 
 # Vertical axial resistor · 6.35 mm · 1W
 
+[KiCad 9](../../../KiCad/README.md) · Search by symbol — `R_Axial_Vertical_P6.35mm_1W`
+
 [Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_Vertical_P6.35mm_1W.PcbLib) · [3D model](STEP/R_Axial_Vertical_P6.35mm_1W.step) · [Compare sizes](../)
 
 The model name specifies an 11 mm long, 4.5 mm diameter body. The 2 W model uses the same spacing with a larger body. The lead axes in STEP lie at X = -6.35036 and 0.0 mm. The height field is zero. Use the model and a real part for clearance checks.
