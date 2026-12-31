@@ -166,7 +166,7 @@
     "package": "0805",
     "metric_code": "RR2012M",
     "mount": "SMD",
-    "assembly": "unknown",
+    "assembly": "HandSolder",
     "pads_xywh_mm": {
       "1": [
         -1.100011,
@@ -194,7 +194,9 @@
     "footprint_sha256": "9e45f76695b20f0f5e05195559c4cbe8c1f188593bf62539efb6b5c968ed9aad",
     "step_sha256": "8767a7b640c27c73de8bb17dea7178514be6a549c5977d553a5bd3c0f2769f14",
     "symbol_file": "Shared/Schematic/Resistor.SchLib",
-    "symbol_assignment": "manual"
+    "symbol_assignment": "manual",
+    "assembly_basis": "Inferred from owner guidance and longer pads versus Vishay D/CRCW reflow example",
+    "physical_trial": "unverified"
   },
   {
     "id": "R_1206_3216Metric",
@@ -203,7 +205,7 @@
     "package": "1206",
     "metric_code": "RR3216M",
     "mount": "SMD",
-    "assembly": "unknown",
+    "assembly": "HandSolder",
     "pads_xywh_mm": {
       "1": [
         -1.599999,
@@ -231,7 +233,9 @@
     "footprint_sha256": "d7f89fa1dbb8e2cde6e7f41d61d5caaa0ac411a01b2b3b9355f0eb47d388fb2c",
     "step_sha256": "917be7c32a49ab6aad679dbfb3a28d0de07449dd8d9d5e6fd6b1eb3f1cca28c7",
     "symbol_file": "Shared/Schematic/Resistor.SchLib",
-    "symbol_assignment": "manual"
+    "symbol_assignment": "manual",
+    "assembly_basis": "Inferred from owner guidance and longer pads versus Vishay D/CRCW reflow example",
+    "physical_trial": "unverified"
   },
   {
     "id": "R_2010_5025Metric",
@@ -240,7 +244,7 @@
     "package": "2010",
     "metric_code": "RR5025M",
     "mount": "SMD",
-    "assembly": "unknown",
+    "assembly": "HandSolder",
     "pads_xywh_mm": {
       "2": [
         2.413,
@@ -268,7 +272,9 @@
     "footprint_sha256": "02cbfcb67ab79c632d62b769c3ee24e9d9b87ffff3fd91e4292a7cf44f3c5e53",
     "step_sha256": "1d279b82a127cc21dad66b0c0d9c95951ed168eff65bc4dabeb40c5b0593423b",
     "symbol_file": "Shared/Schematic/Resistor.SchLib",
-    "symbol_assignment": "manual"
+    "symbol_assignment": "manual",
+    "assembly_basis": "Inferred from owner guidance and longer pads versus Vishay D/CRCW reflow example",
+    "physical_trial": "unverified"
   },
   {
     "id": "R_2512_6332Metric",
@@ -277,7 +283,7 @@
     "package": "2512",
     "metric_code": "RR6332M",
     "mount": "SMD",
-    "assembly": "unknown",
+    "assembly": "HandSolder",
     "pads_xywh_mm": {
       "2": [
         3.048,
@@ -305,6 +311,8 @@
     "footprint_sha256": "6719a8d6f06b3c3e1ab1b7416644c3b6a08afc9e7c4603a07e0fa5aeedad9070",
     "step_sha256": "f129326446d49477c19d0ef6aa26b41d10b8617f59667680051bea9b7fb1005b",
     "symbol_file": "Shared/Schematic/Resistor.SchLib",
-    "symbol_assignment": "manual"
+    "symbol_assignment": "manual",
+    "assembly_basis": "Inferred from owner guidance and longer pads versus Vishay D/CRCW reflow example",
+    "physical_trial": "unverified"
   }
 ]

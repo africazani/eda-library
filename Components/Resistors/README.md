@@ -8,6 +8,8 @@
 
 ## Surface-mount chip resistors
 
+**Hand soldering (HandSolder)** — These four patterns were classified using the owner’s guidance and the pad length for each size compared with the Vishay reflow example. The gap alone cannot identify the intended process.
+
 Click the size for a dimensioned copper drawing, reflow comparison and installation steps. All dimensions are in mm. Through-hole parts are listed below.
 
 |Size|Metric code|One pad|Pitch|Inner gap|Outer span|
