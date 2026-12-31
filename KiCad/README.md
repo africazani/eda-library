@@ -4,7 +4,7 @@
 
 [Symbol library](EDA_Library.kicad_sym) · [Footprint library](EDA_Library.pretty/) · [Repository](https://github.com/africazani/eda-library)
 
-Each symbol already points to one footprint. Each footprint contains its mounted STEP model. All 14 variants are editable. Keep the two libraries together in a stable folder.
+Each symbol already points to one footprint. Each footprint contains its mounted STEP model. All 18 variants are editable. Keep the two libraries together in a stable folder.
 
 ## First installation
 
@@ -34,13 +34,17 @@ The two Tiny RTC symbols have different pin positions. Choose BatteryUp for acce
 |`R_Axial_Vertical_P3.81mm_0.25W`|[R_Axial_Vertical_P3.81mm_0.25W](EDA_Library.pretty/R_Axial_Vertical_P3.81mm_0.25W.kicad_mod)|[Details](../Components/Resistors/R_Axial_Vertical_P3.81mm_0.25W/README.md)|
 |`R_Axial_Vertical_P6.35mm_1W`|[R_Axial_Vertical_P6.35mm_1W](EDA_Library.pretty/R_Axial_Vertical_P6.35mm_1W.kicad_mod)|[Details](../Components/Resistors/R_Axial_Vertical_P6.35mm_1W/README.md)|
 |`R_Axial_Vertical_P6.35mm_2W`|[R_Axial_Vertical_P6.35mm_2W](EDA_Library.pretty/R_Axial_Vertical_P6.35mm_2W.kicad_mod)|[Details](../Components/Resistors/R_Axial_Vertical_P6.35mm_2W/README.md)|
+|`R_0805_2012Metric`|[R_0805_2012Metric](EDA_Library.pretty/R_0805_2012Metric.kicad_mod)|[Details](../Components/Resistors/R_0805_2012Metric/README.md)|
+|`R_1206_3216Metric`|[R_1206_3216Metric](EDA_Library.pretty/R_1206_3216Metric.kicad_mod)|[Details](../Components/Resistors/R_1206_3216Metric/README.md)|
+|`R_2010_5025Metric`|[R_2010_5025Metric](EDA_Library.pretty/R_2010_5025Metric.kicad_mod)|[Details](../Components/Resistors/R_2010_5025Metric/README.md)|
+|`R_2512_6332Metric`|[R_2512_6332Metric](EDA_Library.pretty/R_2512_6332Metric.kicad_mod)|[Details](../Components/Resistors/R_2512_6332Metric/README.md)|
 
 ## Troubleshooting and verification
 
 - If the footprint is missing, verify the nickname and the path to the extracted .pretty folder. If the symbol is missing, check the selected library scope.
 - For a missing 3D body, check model visibility and use the original KiCad 9 footprint. Adding another STEP may duplicate the body. Bare module models remain in the original STEP folders.
 - The part guides use Altium coordinates. KiCad reverses the Y sign. Compare pad numbers and distances. For microSD check MISO pin 4 against your board. The 1 W horizontal resistor source model mentions 1.2w. Verify the actual body before ordering.
-- Tested with KiCad 9.0.3. All 103 pads, 14 symbol links and embedded STEP copies were checked. A board with these parts and no wiring passed DRC and rendered in 3D. Check electrical types, mechanical clearance, ERC and DRC on your own design. Physical fit and assembly method are unverified.
+- Tested with KiCad 9.0.3. All 111 pads, 18 symbol links and embedded STEP copies were checked. Unwired test layouts passed DRC and rendered in 3D. Check electrical types, mechanical clearance, ERC and DRC on your own design. Physical fit and assembly method are unverified.
 
 [KiCad schematic manual](https://docs.kicad.org/9.0/en/eeschema/eeschema.html) · [PCB manual](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html)
 

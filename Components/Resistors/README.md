@@ -1,10 +1,23 @@
 [English](README.md) | [فارسی](README.fa.md)
 
-# Axial resistors
+# Resistors
 
 [KiCad 9](../../KiCad/README.md)
 
 [First-time setup](../../Library-Info/README.md) · [Symbol and assignment](Shared/) · [Download SchLib](Shared/Schematic/Resistor.SchLib) · [Catalog](catalog.json)
+
+## Surface-mount chip resistors
+
+Click the size for a dimensioned copper drawing, reflow comparison and installation steps. All dimensions are in mm. Through-hole parts are listed below.
+
+|Size|Metric code|One pad|Pitch|Inner gap|Outer span|
+|---|---|---:|---:|---:|---:|
+|[0805](R_0805_2012Metric/README.md)|RR2012M|1.0 × 1.5|2.2|1.2|3.2|
+|[1206](R_1206_3216Metric/README.md)|RR3216M|1.2 × 1.8|3.2|2.0|4.4|
+|[2010](R_2010_5025Metric/README.md)|RR5025M|1.8 × 2.7|4.826|3.026|6.626|
+|[2512](R_2512_6332Metric/README.md)|RR6332M|2.5 × 3.4|6.096|3.596|8.596|
+
+## Axial through-hole resistors
 
 ## Which package fits?
 

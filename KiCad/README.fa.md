@@ -6,7 +6,7 @@
 
 [نمادها](EDA_Library.kicad_sym) · [فوت‌پرینت‌ها](EDA_Library.pretty/) · [مخزن اصلی](https://github.com/africazani/eda-library)
 
-هر نماد به یک فوت‌پرینت مشخص وصل شده و مدل STEP نصب‌شده داخل همان فوت‌پرینت است. هر ۱۴ حالت قابل ویرایش‌اند. دو کتابخانه را کنار هم در یک پوشهٔ ثابت نگه دارید.
+هر نماد به یک فوت‌پرینت مشخص وصل شده و مدل STEP نصب‌شده داخل همان فوت‌پرینت است. هر ۱۸ حالت قابل ویرایش‌اند. دو کتابخانه را کنار هم در یک پوشهٔ ثابت نگه دارید.
 
 ## اولین نصب
 
@@ -36,13 +36,17 @@
 |`R_Axial_Vertical_P3.81mm_0.25W`|[R_Axial_Vertical_P3.81mm_0.25W](EDA_Library.pretty/R_Axial_Vertical_P3.81mm_0.25W.kicad_mod)|[جزئیات](../Components/Resistors/R_Axial_Vertical_P3.81mm_0.25W/README.fa.md)|
 |`R_Axial_Vertical_P6.35mm_1W`|[R_Axial_Vertical_P6.35mm_1W](EDA_Library.pretty/R_Axial_Vertical_P6.35mm_1W.kicad_mod)|[جزئیات](../Components/Resistors/R_Axial_Vertical_P6.35mm_1W/README.fa.md)|
 |`R_Axial_Vertical_P6.35mm_2W`|[R_Axial_Vertical_P6.35mm_2W](EDA_Library.pretty/R_Axial_Vertical_P6.35mm_2W.kicad_mod)|[جزئیات](../Components/Resistors/R_Axial_Vertical_P6.35mm_2W/README.fa.md)|
+|`R_0805_2012Metric`|[R_0805_2012Metric](EDA_Library.pretty/R_0805_2012Metric.kicad_mod)|[جزئیات](../Components/Resistors/R_0805_2012Metric/README.fa.md)|
+|`R_1206_3216Metric`|[R_1206_3216Metric](EDA_Library.pretty/R_1206_3216Metric.kicad_mod)|[جزئیات](../Components/Resistors/R_1206_3216Metric/README.fa.md)|
+|`R_2010_5025Metric`|[R_2010_5025Metric](EDA_Library.pretty/R_2010_5025Metric.kicad_mod)|[جزئیات](../Components/Resistors/R_2010_5025Metric/README.fa.md)|
+|`R_2512_6332Metric`|[R_2512_6332Metric](EDA_Library.pretty/R_2512_6332Metric.kicad_mod)|[جزئیات](../Components/Resistors/R_2512_6332Metric/README.fa.md)|
 
 ## رفع اشکال و بررسی نتیجه
 
 - اگر فوت‌پرینت پیدا نشد، نام مستعار و مسیر پوشهٔ استخراج‌شدهٔ .pretty را کنترل کنید. اگر نماد دیده نمی‌شود، محدودهٔ نصب کتابخانه را بررسی کنید.
 - اگر بدنهٔ سه‌بعدی دیده نشد، نمایش مدل‌ها را کنترل کنید و فوت‌پرینت اصلی KiCad 9 را به کار ببرید. افزودن دوبارهٔ STEP ممکن است دو بدنه روی هم بسازد. مدل‌های بدون هدر در پوشه‌های اصلی STEP هستند.
 - مختصات راهنمای قطعه مربوط به Altium است. علامت Y در KiCad برعکس است. شماره و فاصلهٔ پدها را مقایسه کنید. برای microSD پایهٔ ۴ یعنی MISO را با برد خود بسنجید. نام مدل مقاومت خوابیدهٔ ۱ وات عبارت 1.2w دارد. پیش از سفارش ابعاد بدنه را کنترل کنید.
-- در KiCad 9.0.3 هر ۱۰۳ پد، ۱۴ اتصال نماد به فوت‌پرینت و مدل‌های تعبیه‌شده بررسی شدند. برد آزمایشی بدون سیم‌کشی، بررسی قواعد طراحی (DRC) را گذراند و در نمای سه‌بعدی نمایش داده شد. در پروژهٔ خودتان نوع الکتریکی پایه‌ها، فضای مکانیکی، بررسی الکتریکی شماتیک (ERC) و DRC را کنترل کنید. انطباق فیزیکی و روش مونتاژ هنوز تأیید نشده است.
+- در KiCad 9.0.3 هر ۱۱۱ پد، ۱۸ اتصال نماد به فوت‌پرینت و مدل‌های تعبیه‌شده بررسی شدند. بردهای آزمایشی بدون سیم‌کشی، بررسی قواعد طراحی (DRC) را گذراندند و در نمای سه‌بعدی نمایش داده شدند. در پروژهٔ خودتان نوع الکتریکی پایه‌ها، فضای مکانیکی، بررسی الکتریکی شماتیک (ERC) و DRC را کنترل کنید. انطباق فیزیکی و روش مونتاژ هنوز تأیید نشده است.
 
 [راهنمای شماتیک KiCad](https://docs.kicad.org/9.0/en/eeschema/eeschema.html) · [راهنمای برد](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html)
 

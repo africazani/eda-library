@@ -8,7 +8,7 @@
 
 Practice moving a resistor from schematic to board, or choose a module by pin count and orientation. These two categories currently provide Altium libraries, native KiCad 9 libraries and STEP models. Other categories are being populated.
 
-[Axial resistor dimensions](Components/Resistors/) · [Module symbols and mounting options](Components/Modules/)
+[SMD and axial resistor dimensions](Components/Resistors/) · [Module symbols and mounting options](Components/Modules/)
 
 ---
 
