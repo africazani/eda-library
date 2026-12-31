@@ -1,32 +1,34 @@
-# مقاومت محوری ایستاده · 6.35 mm · 2 W
+[English](README.md) | [فارسی](README.fa.md)
 
-[فوت‌پرینت](Footprint/R_Axial_Vertical_P6.35mm_2W.PcbLib) · [مدل STEP](STEP/R_Axial_Vertical_P6.35mm_2W.step) · [نماد عمومی و راهنمای اتصال](../Shared/) · [مقایسه](../)
+# Vertical axial resistor · 6.35 mm · 2W
 
-در نام منبع STEP طول بدنه ۱۵ و قطر ۵ میلی‌متر آمده است. فضای بالای برد را با این مدل بررسی کنید. مدل ۱ وات با همین گام، بدنهٔ کوتاه‌تری دارد.
+[Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_Vertical_P6.35mm_2W.PcbLib) · [3D model](STEP/R_Axial_Vertical_P6.35mm_2W.step) · [Compare sizes](../)
 
-## ابعاد نصب
+The model name specifies a 15 mm long, 5 mm diameter body. The 1 W version has the same spacing and a shorter body. The lead axes in STEP lie at X = -6.35036 and 0.0 mm. The height field is zero. Use the model and a real part for clearance checks.
 
-|کمیت|میلی‌متر|
+## How to use this package
+
+1. Stand the body upright with one lead returning down beside it. Check enclosure height. The lead centers must be 6.35 mm apart at board level.
+2. Install the two libraries using the [setup guide](../../../Library-Info/README.md). Place `Resistor` and assign `RES_STAND_2W` manually. The source file was `RES_STAND_2W.PcbLib`. Enter the resistance separately.
+3. Check the pad positions below. In 3D use the embedded model to preserve its rotation and height. The separate STEP is a copy for inspection.
+
+## Dimensions
+
+|Measurement|mm|
 |---|---:|
-|گام سوراخ‌های برد|6.35|
-|فاصلهٔ محور پایه‌ها در STEP|6.35036|
-|قطر سوراخ|1.524|
-|ابعاد پد بالا|3.048 × 3.048|
-|قطر سیم مدل|0.8|
-|شعاع خم روی محور سیم|1.2|
-|شعاع داخلی و خارجی خم|0.8 / 1.6|
+|PCB pitch|6.35|
+|STEP lead spacing|6.35036|
+|Hole diameter|1.524|
+|Top pad size|3.048 × 3.048|
+|Model wire diameter|0.8|
+|Bend radius at wire center|1.2|
+|Inside and outside radii|0.8 / 1.6|
 
-محور دو پایه در دستگاه مختصات مدل روی X برابر -6.35036 و 0.0 میلی‌متر است. مبنای شعاع خم، میانگین شعاع قوس داخلی و خارجی مدل است. این اندازه‌ها برای انتخاب هندسهٔ مدل هستند. حد مجاز خم به قطعهٔ واقعی وابسته است.
+The radius describes the model. Check the permitted bend for the actual part. The center radius is the mean of the inner and outer arcs.
 
-## اتصال در Altium
-
-نام داخلی `RES_STAND_2W` و فایل منبع `RES_STAND_2W.PcbLib` است. نماد مشترک به صورت خودکار به این پکیج متصل نیست.
-
-|پین نماد|پد|X (mm)|Y (mm)|
+|Symbol pin|Pad|X (mm)|Y (mm)|
 |---|---|---:|---:|
-|۱|۱|0.0|0.0|
-|۲|۲|6.35|0.0|
+|1|1|0.0|0.0|
+|2|2|6.35|0.0|
 
-**مونتاژ** این مدل پایه‌دار و سوراخ‌دار (THT) است. اختصاص به مونتاژ دستی یا ماشینی مستند نشده است. ارتفاع ثبت‌شده در PcbLib صفر است. برای کنترل تداخل از مدل سه‌بعدی و اندازهٔ واقعی قطعه استفاده کنید.
-
-فایل STEP از همین فوت‌پرینت استخراج شده است. گام بررسی شده و جای‌گذاری سه‌بعدی در Altium هنوز آزمایش نشده است. توان از نام منبع گرفته شده و شمارهٔ سفارش سازنده مشخص نیست.
+**Assembly** Both leads pass through the board (THT). Hand or machine assembly suitability is unverified. Wattage comes from the source label. No manufacturer order code is confirmed. Pitch has been checked, but 3D placement in Altium still needs testing.

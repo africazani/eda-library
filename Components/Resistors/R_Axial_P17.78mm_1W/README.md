@@ -1,32 +1,34 @@
-# مقاومت محوری خوابیده · 17.78 mm · 1 W
+[English](README.md) | [فارسی](README.fa.md)
 
-[فوت‌پرینت](Footprint/R_Axial_P17.78mm_1W.PcbLib) · [مدل STEP](STEP/R_Axial_P17.78mm_1W.step) · [نماد عمومی و راهنمای اتصال](../Shared/) · [مقایسه](../)
+# Horizontal axial resistor · 17.78 mm · 1W
 
-نام فایل اصلی STEP عبارت 1.2w دارد. برچسب ۱ وات از نام فوت‌پرینت آمده است. گام پایه‌ها تطبیق دارد ولی توان و ابعاد بدنه را با قطعهٔ واقعی کنترل کنید.
+[Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_P17.78mm_1W.PcbLib) · [3D model](STEP/R_Axial_P17.78mm_1W.step) · [Compare sizes](../)
 
-## ابعاد نصب
+The STEP name includes 1.2w. The 1 W label comes from the footprint. Check body size and rating independently. The lead axes in STEP lie at Y = -2.89 and 14.89 mm. The height field is zero. Use the model and a real part for clearance checks.
 
-|کمیت|میلی‌متر|
+## How to use this package
+
+1. Lay the body parallel to the board. Check that the body and bends fit between the holes. The lead centers must be 17.78 mm apart at board level.
+2. Install the two libraries using the [setup guide](../../../Library-Info/README.md). Place `Resistor` and assign `RES_1W` manually. The source file was `RES_1W.PcbLib`. Enter the resistance separately.
+3. Check the pad positions below. In 3D use the embedded model to preserve its rotation and height. The separate STEP is a copy for inspection.
+
+## Dimensions
+
+|Measurement|mm|
 |---|---:|
-|گام سوراخ‌های برد|17.78|
-|فاصلهٔ محور پایه‌ها در STEP|17.78|
-|قطر سوراخ|1.2|
-|ابعاد پد بالا|2.54 × 2.54|
-|قطر سیم مدل|0.8|
-|شعاع خم روی محور سیم|0.9|
-|شعاع داخلی و خارجی خم|0.5 / 1.3|
+|PCB pitch|17.78|
+|STEP lead spacing|17.78|
+|Hole diameter|1.2|
+|Top pad size|2.54 × 2.54|
+|Model wire diameter|0.8|
+|Bend radius at wire center|0.9|
+|Inside and outside radii|0.5 / 1.3|
 
-محور دو پایه در دستگاه مختصات مدل روی Y برابر -2.89 و 14.89 میلی‌متر است. مبنای شعاع خم، سطح حلقوی سیم در STEP است. این اندازه‌ها برای انتخاب هندسهٔ مدل هستند. حد مجاز خم به قطعهٔ واقعی وابسته است.
+The radius describes the model. Check the permitted bend for the actual part. The center radius comes from the toroidal surface.
 
-## اتصال در Altium
-
-نام داخلی `RES_1W` و فایل منبع `RES_1W.PcbLib` است. نماد مشترک به صورت خودکار به این پکیج متصل نیست.
-
-|پین نماد|پد|X (mm)|Y (mm)|
+|Symbol pin|Pad|X (mm)|Y (mm)|
 |---|---|---:|---:|
-|۱|۱|0.0|0.0|
-|۲|۲|17.78|0.0|
+|1|1|0.0|0.0|
+|2|2|17.78|0.0|
 
-**مونتاژ** این مدل پایه‌دار و سوراخ‌دار (THT) است. اختصاص به مونتاژ دستی یا ماشینی مستند نشده است. ارتفاع ثبت‌شده در PcbLib صفر است. برای کنترل تداخل از مدل سه‌بعدی و اندازهٔ واقعی قطعه استفاده کنید.
-
-فایل STEP از همین فوت‌پرینت استخراج شده است. گام بررسی شده و جای‌گذاری سه‌بعدی در Altium هنوز آزمایش نشده است. توان از نام منبع گرفته شده و شمارهٔ سفارش سازنده مشخص نیست.
+**Assembly** Both leads pass through the board (THT). Hand or machine assembly suitability is unverified. Wattage comes from the source label. No manufacturer order code is confirmed. Pitch has been checked, but 3D placement in Altium still needs testing.

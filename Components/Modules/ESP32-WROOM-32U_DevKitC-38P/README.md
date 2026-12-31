@@ -1,26 +1,36 @@
+[English](README.md) | [فارسی](README.fa.md)
+
 # ESP32-DevKitC V4 · ESP32-WROOM-32U
 
-دو ردیف ۱۹ پایه با گام ۲٫۵۴ و فاصلهٔ ردیف ۲۵٫۴ میلی‌متر. مدل دارای کانکتور آنتن خارجی و Micro-USB است.
+[First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
-[نماد شماتیک](Schematic/ESP32-WROOM-32U_DevKitC-38P.SchLib) · `ESP32-DevKitC-38P` · [کتابخانهٔ فوت‌پرینت](Footprint/ESP32-WROOM-32U_DevKitC-38P.PcbLib)
+This development board uses two 19-pin rows with 2.54 mm pitch and 25.40 mm between rows. Check for Micro-USB and an external antenna connector.
 
-## انتخاب حالت نصب
+## Fit check
 
-|نام در Altium|مدل تعبیه‌شده|جهت و مرجع ارتفاع Z=0|ارتفاع ثبت‌شده (mm)|
+Check pad 1 (3V3) and pad 20 (GND) at the same end of opposite rows. Leave room for the USB plug and antenna cable. A similar board with a different pin count needs its own layout.
+
+## Install this board
+
+1. Download the [symbol](Schematic/ESP32-WROOM-32U_DevKitC-38P.SchLib) and [footprint library](Footprint/ESP32-WROOM-32U_DevKitC-38P.PcbLib). Place `ESP32-DevKitC-38P` in the schematic. Use only one copy of the symbol if you already installed the shared library.
+2. Select the exact footprint below. A header is the strip of pins joining the module to the main board. Z=0 marks the surface from which the model measures height.
+3. Before updating the PCB, match pad 1 and the other signals to the physical board. After transfer, inspect the connectors and space above and below the board in 3D.
+
+|Altium footprint|Embedded STEP|Orientation and reference plane Z=0|Library height (mm)|
 |---|---|---|---|
-|`ESP32-DevKitC-38P_Header`|[ESP32-WROOM-32U_DevKitC-38P_Headers.step](STEP/ESP32-WROOM-32U_DevKitC-38P_Headers.step)|هدر نری، سطح نشیمن هدر|7.35|
+|`ESP32-DevKitC-38P_Header`|[ESP32-WROOM-32U_DevKitC-38P_Headers.step](STEP/ESP32-WROOM-32U_DevKitC-38P_Headers.step)|Male header, seating plane|7.35|
 
-[مدل بدون هدر](STEP/ESP32-WROOM-32U_DevKitC-38P_NoHeaders.step) برای بررسی برد ماژول بدون پایه است. مبدأ ارتفاع زیر PCB است. این مدل فوت‌پرینت جداگانه ندارد و جایگزینی مستقیم آن می‌تواند ارتفاع نصب را تغییر دهد.
+[NoHeaders model](STEP/ESP32-WROOM-32U_DevKitC-38P_NoHeaders.step) shows the board without pins. Its origin is the underside of the module PCB. It has no separate footprint. Swapping it into the mounted layout can shift the apparent height.
 
-**روش مونتاژ** پایه‌ها در سوراخ برد میزبان قرار می‌گیرند (THT). اختصاص به لحیم‌کاری دستی یا دستگاه جای‌گذاری تأیید نشده است.
+**Assembly** The pins go through holes in the host board (THT). Suitability for hand soldering or automatic placement has not been established.
 
-## نگاشت پایه‌ها
+## Pin and pad map
 
-مختصات نسبت به مبدأ فوت‌پرینت و اندازه‌ها بر حسب میلی‌متر هستند. نام سیگنال از شمارهٔ متناظر در نماد خوانده شده است. این تطبیق فایل‌ها جای آزمون روی برد واقعی را نمی‌گیرد.
+All dimensions are in millimeters. X and Y are measured from the footprint origin. Negative values are positions on the opposite side of zero. Signal names come from matching symbol pin numbers. Model files were compared with the embedded copies. Check actual fit and opening in Altium before production.
 
 ### ESP32-DevKitC-38P_Header
 
-|پد|سیگنال|X|Y|ابعاد پد بالا|قطر سوراخ|
+|Pad|Signal|X|Y|Top pad size|Hole diameter|
 |---|---|---:|---:|---|---:|
 |1|`3V3`|22.86|12.7|1.7 × 1.7|1.0|
 |2|`EN`|20.32|12.7|1.7 × 1.7|1.0|
@@ -61,5 +71,4 @@
 |37|`SD0/IO7`|-20.32|-12.7|1.7 × 1.7|1.0|
 |38|`CLK/IO6`|-22.86|-12.7|1.7 × 1.7|1.0|
 
-
-[مرجع سازنده برای نام تراشه یا برد](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html) · ابعاد از فایل‌های همین کتابخانه استخراج شده‌اند.
+[Manufacturer reference for the chip or board](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html). Dimensions come from the supplied library files.

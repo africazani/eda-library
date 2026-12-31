@@ -2,7 +2,9 @@
 
 # EDA Library
 
-A collection of component libraries for **Altium Designer** and **KiCad**, with detailed **3D STEP models** (including the markings printed on the ICs): schematic symbols, footprints and 3D bodies for modules, ICs, connectors, passives and many other parts.
+[Start here — place your first part in Altium](Library-Info/README.md)
+
+Practice moving a resistor from schematic to board, or choose a module by pin count and orientation. These two categories currently provide Altium libraries and STEP models. Other categories are being populated.
 
 [Axial resistor dimensions](Components/Resistors/) · [Module symbols and mounting options](Components/Modules/)
 
@@ -56,16 +58,9 @@ Components/<Category>/<Part-Name>/
 
 ## Download
 
-**Option 1 – The complete library (recommended)**
-Everything in one package: go to the [**Releases**](https://github.com/africazani/eda-library/releases/latest) page and download the latest `.zip` from the *Assets* section. Each release has release notes listing what was added or changed.
+For the latest files, choose **Code → Download ZIP** on the repository home page and extract the archive. For a single part, open its guide, follow a file link and click **Download raw file**. For resistors, also download the shared symbol.
 
-**Option 2 – A single part**
-Browse the [`Components`](Components/) folder, open the part you need and download its files:
-
-1. Open the part folder (e.g. `Components/Modules/ESP32-WROOM-32U_DevKitC-38P/`).
-2. Click a file, then the **Download raw file** button (or use *Code → Download ZIP* to get the whole repository).
-
-Installation steps and notes: see [Library-Info](Library-Info/).
+Each part includes only the applicable folders. [Installation and troubleshooting](Library-Info/README.md)
 
 ## License
 

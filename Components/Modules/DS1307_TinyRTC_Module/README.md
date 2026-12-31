@@ -1,27 +1,37 @@
+[English](README.md) | [فارسی](README.fa.md)
+
 # Tiny RTC · DS1307 + AT24C32
 
-دو ردیف ۷ و ۵ پایه با گام ۲٫۵۴ میلی‌متر. با برگرداندن برد، ترتیب مکانی پدها عوض می‌شود. برای تغییر جهت، فوت‌پرینت متناظر را انتخاب کنید.
+[First-time setup and troubleshooting](../../../Library-Info/README.md) · [Compare boards](../)
 
-[نماد شماتیک](Schematic/DS1307_TinyRTC_Module.SchLib) · `TinyRTC_DS1307` · [کتابخانهٔ فوت‌پرینت](Footprint/DS1307_TinyRTC_Module.PcbLib)
+This clock board has two rows of 7 and 5 pins at 2.54 mm pitch. Choose which face must remain accessible. BatteryUp exposes the cell. ComponentsUp puts the holder underneath, so check the gap below the module.
 
-## انتخاب حالت نصب
+## Fit check
 
-|نام در Altium|مدل تعبیه‌شده|جهت و مرجع ارتفاع Z=0|ارتفاع ثبت‌شده (mm)|
+Check BAT on pad 1. Its X coordinate changes from −6.56 to +6.56 mm between footprints. Select the matching footprint when you flip the board. Rotating the 3D body alone leaves the pads unchanged.
+
+## Install this board
+
+1. Download the [symbol](Schematic/DS1307_TinyRTC_Module.SchLib) and [footprint library](Footprint/DS1307_TinyRTC_Module.PcbLib). Place `TinyRTC_DS1307` in the schematic. Use only one copy of the symbol if you already installed the shared library.
+2. Select the exact footprint below. A header is the strip of pins joining the module to the main board. Z=0 marks the surface from which the model measures height.
+3. Before updating the PCB, match pad 1 and the other signals to the physical board. After transfer, inspect the connectors and space above and below the board in 3D.
+
+|Altium footprint|Embedded STEP|Orientation and reference plane Z=0|Library height (mm)|
 |---|---|---|---|
-|`TinyRTC_DS1307_BatteryUp`|[DS1307_TinyRTC_Module_Headers_BatteryUp.step](STEP/DS1307_TinyRTC_Module_Headers_BatteryUp.step)|باتری بالا، نشیمن پلاستیک هدر (پیش‌فرض)|7.8|
-|`TinyRTC_DS1307_ComponentsUp`|[DS1307_TinyRTC_Module_Headers.step](STEP/DS1307_TinyRTC_Module_Headers.step)|قطعات بالا، باتری زیر برد، نشیمن جاباتری|7.0|
+|`TinyRTC_DS1307_BatteryUp`|[DS1307_TinyRTC_Module_Headers_BatteryUp.step](STEP/DS1307_TinyRTC_Module_Headers_BatteryUp.step)|Battery up, plastic header seat (default)|7.8|
+|`TinyRTC_DS1307_ComponentsUp`|[DS1307_TinyRTC_Module_Headers.step](STEP/DS1307_TinyRTC_Module_Headers.step)|Components up, battery below, holder seat|7.0|
 
-[مدل بدون هدر](STEP/DS1307_TinyRTC_Module_NoHeaders.step) برای بررسی برد ماژول بدون پایه است. مبدأ ارتفاع زیر PCB است. این مدل فوت‌پرینت جداگانه ندارد و جایگزینی مستقیم آن می‌تواند ارتفاع نصب را تغییر دهد.
+[NoHeaders model](STEP/DS1307_TinyRTC_Module_NoHeaders.step) shows the board without pins. Its origin is the underside of the module PCB. It has no separate footprint. Swapping it into the mounted layout can shift the apparent height.
 
-**روش مونتاژ** پایه‌ها در سوراخ برد میزبان قرار می‌گیرند (THT). اختصاص به لحیم‌کاری دستی یا دستگاه جای‌گذاری تأیید نشده است.
+**Assembly** The pins go through holes in the host board (THT). Suitability for hand soldering or automatic placement has not been established.
 
-## نگاشت پایه‌ها
+## Pin and pad map
 
-مختصات نسبت به مبدأ فوت‌پرینت و اندازه‌ها بر حسب میلی‌متر هستند. نام سیگنال از شمارهٔ متناظر در نماد خوانده شده است. این تطبیق فایل‌ها جای آزمون روی برد واقعی را نمی‌گیرد.
+All dimensions are in millimeters. X and Y are measured from the footprint origin. Negative values are positions on the opposite side of zero. Signal names come from matching symbol pin numbers. Model files were compared with the embedded copies. Check actual fit and opening in Altium before production.
 
 ### TinyRTC_DS1307_BatteryUp
 
-|پد|سیگنال|X|Y|ابعاد پد بالا|قطر سوراخ|
+|Pad|Signal|X|Y|Top pad size|Hole diameter|
 |---|---|---:|---:|---|---:|
 |1|`BAT`|-6.56|12.15|1.7 × 1.7|1.0|
 |2|`GND`|-4.02|12.15|1.7 × 1.7|1.0|
@@ -38,7 +48,7 @@
 
 ### TinyRTC_DS1307_ComponentsUp
 
-|پد|سیگنال|X|Y|ابعاد پد بالا|قطر سوراخ|
+|Pad|Signal|X|Y|Top pad size|Hole diameter|
 |---|---|---:|---:|---|---:|
 |1|`BAT`|6.56|12.15|1.7 × 1.7|1.0|
 |2|`GND`|4.02|12.15|1.7 × 1.7|1.0|
@@ -53,5 +63,4 @@
 |11|`SCL`|-2.33|-12.37|1.7 × 1.7|1.0|
 |12|`DS`|-4.87|-12.37|1.7 × 1.7|1.0|
 
-
-[مرجع سازنده برای نام تراشه یا برد](https://www.analog.com/en/products/ds1307.html) · ابعاد از فایل‌های همین کتابخانه استخراج شده‌اند.
+[Manufacturer reference for the chip or board](https://www.analog.com/en/products/ds1307.html). Dimensions come from the supplied library files.

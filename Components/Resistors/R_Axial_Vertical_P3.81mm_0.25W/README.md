@@ -1,32 +1,34 @@
-# مقاومت محوری ایستاده · 3.81 mm · 0.25 W
+[English](README.md) | [فارسی](README.fa.md)
 
-[فوت‌پرینت](Footprint/R_Axial_Vertical_P3.81mm_0.25W.PcbLib) · [مدل STEP](STEP/R_Axial_Vertical_P3.81mm_0.25W.step) · [نماد عمومی و راهنمای اتصال](../Shared/) · [مقایسه](../)
+# Vertical axial resistor · 3.81 mm · 0.25W
 
-فاصلهٔ سوراخ‌ها ۱۵۰ میل است. مدل ۱۰۰ میل نام داخلی یکسان و سوراخ کوچک‌تری دارد. در نام منبع STEP طول بدنه ۶ و قطر ۲٫۳ میلی‌متر آمده است.
+[Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_Vertical_P3.81mm_0.25W.PcbLib) · [3D model](STEP/R_Axial_Vertical_P3.81mm_0.25W.step) · [Compare sizes](../)
 
-## ابعاد نصب
+This 150 mil version shares its internal name with the smaller 100 mil version. The model name specifies a 6 mm long, 2.3 mm diameter body. The lead axes in STEP lie at X = -3.80952 and 0.0 mm. The height field is zero. Use the model and a real part for clearance checks.
 
-|کمیت|میلی‌متر|
+## How to use this package
+
+1. Stand the body upright with one lead returning down beside it. Check enclosure height. The lead centers must be 3.81 mm apart at board level.
+2. Install the two libraries using the [setup guide](../../../Library-Info/README.md). Place `Resistor` and assign `RES_STAND` manually. The source file was `RES_STAND.PcbLib`. Enter the resistance separately.
+3. Check the pad positions below. In 3D use the embedded model to preserve its rotation and height. The separate STEP is a copy for inspection.
+
+## Dimensions
+
+|Measurement|mm|
 |---|---:|
-|گام سوراخ‌های برد|3.81|
-|فاصلهٔ محور پایه‌ها در STEP|3.80952|
-|قطر سوراخ|1.016|
-|ابعاد پد بالا|2.032 × 2.032|
-|قطر سیم مدل|0.6|
-|شعاع خم روی محور سیم|0.9|
-|شعاع داخلی و خارجی خم|0.6 / 1.2|
+|PCB pitch|3.81|
+|STEP lead spacing|3.80952|
+|Hole diameter|1.016|
+|Top pad size|2.032 × 2.032|
+|Model wire diameter|0.6|
+|Bend radius at wire center|0.9|
+|Inside and outside radii|0.6 / 1.2|
 
-محور دو پایه در دستگاه مختصات مدل روی X برابر -3.80952 و 0.0 میلی‌متر است. مبنای شعاع خم، میانگین شعاع قوس داخلی و خارجی مدل است. این اندازه‌ها برای انتخاب هندسهٔ مدل هستند. حد مجاز خم به قطعهٔ واقعی وابسته است.
+The radius describes the model. Check the permitted bend for the actual part. The center radius is the mean of the inner and outer arcs.
 
-## اتصال در Altium
-
-نام داخلی `RES_STAND` و فایل منبع `RES_STAND.PcbLib` است. نماد مشترک به صورت خودکار به این پکیج متصل نیست.
-
-|پین نماد|پد|X (mm)|Y (mm)|
+|Symbol pin|Pad|X (mm)|Y (mm)|
 |---|---|---:|---:|
-|۱|۱|0.0|0.0|
-|۲|۲|3.81|0.0|
+|1|1|0.0|0.0|
+|2|2|3.81|0.0|
 
-**مونتاژ** این مدل پایه‌دار و سوراخ‌دار (THT) است. اختصاص به مونتاژ دستی یا ماشینی مستند نشده است. ارتفاع ثبت‌شده در PcbLib صفر است. برای کنترل تداخل از مدل سه‌بعدی و اندازهٔ واقعی قطعه استفاده کنید.
-
-فایل STEP از همین فوت‌پرینت استخراج شده است. گام بررسی شده و جای‌گذاری سه‌بعدی در Altium هنوز آزمایش نشده است. توان از نام منبع گرفته شده و شمارهٔ سفارش سازنده مشخص نیست.
+**Assembly** Both leads pass through the board (THT). Hand or machine assembly suitability is unverified. Wattage comes from the source label. No manufacturer order code is confirmed. Pitch has been checked, but 3D placement in Altium still needs testing.

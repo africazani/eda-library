@@ -1,22 +1,34 @@
-# مقاومت محوری خوابیده · 12.7 mm
+[English](README.md) | [فارسی](README.fa.md)
 
-[فوت‌پرینت Altium](Footprint/R_Axial_P12.70mm_0.5W.PcbLib) · [مدل STEP](STEP/R_Axial_P12.70mm_0.5W.step) · [مقایسهٔ گام‌ها](../)
+# Horizontal axial resistor · 12.7 mm · 0.5W
 
-نام داخلی `RES_1/2W` و نام فایل منبع `RES_0.5W.PcbLib` است. توان 0.5 W از نام منبع آمده است. شمارهٔ سفارش سازنده و نماد اختصاصی تأیید نشده‌اند.
+[Symbol](../Shared/Schematic/Resistor.SchLib) · [Footprint](Footprint/R_Axial_P12.70mm_0.5W.PcbLib) · [3D model](STEP/R_Axial_P12.70mm_0.5W.step) · [Compare sizes](../)
 
-|پارامتر|اندازه (mm)|منبع|
-|---|---:|---|
-|گام مرکز تا مرکز دو سوراخ|12.7|مختصات پدهای ۱ و ۲|
-|قطر سوراخ|1.2|PcbLib|
-|ابعاد پد بالا|2.54 × 2.54|PcbLib|
-|قطر سیم|0.75|سطح استوانه‌ای مدل|
-|شعاع خم روی محور سیم|1|سطح حلقوی خم در STEP|
-|شعاع داخلی خم|0.625|شعاع محور منهای نصف قطر سیم|
+The original STEP name includes 4.7M. Set the resistance in the schematic. Bend centers at X = ±5.35 mm give 2 × (5.35 + 1) = 12.7 mm. The height field is zero. Use the model and a real part for clearance checks.
 
-در مدل سه‌بعدی، مرکز قوس‌های خم در X برابر ±5.35 میلی‌متر است. فاصلهٔ دو پایه پس از خم برابر `2 × (5.35 + 1) = 12.7 mm` است و با گام پدها مطابقت دارد. این شعاع هندسهٔ مدل را نشان می‌دهد. حد مجاز خم قطعهٔ واقعی را از سازنده بگیرید.
+## How to use this package
 
-**نصب** بدنه موازی برد است و هر دو پایه از سوراخ‌های برد عبور می‌کنند. اختصاص به مونتاژ دستی یا ماشینی مستند نشده است. ارتفاع در کتابخانه صفر ثبت شده و برای کنترل تداخل قابل اتکا نیست. عبارت 4.7M در نام اصلی مدل آمده و مقدار الکتریکی فوت‌پرینت را تعیین نمی‌کند.
+1. Lay the body parallel to the board. Check that the body and bends fit between the holes. The lead centers must be 12.7 mm apart at board level.
+2. Install the two libraries using the [setup guide](../../../Library-Info/README.md). Place `Resistor` and assign `RES_1/2W` manually. The source file was `RES_0.5W.PcbLib`. Enter the resistance separately.
+3. Check the pad positions below. In 3D use the embedded model to preserve its rotation and height. The separate STEP is a copy for inspection.
 
-فایل STEP از داخل همین فوت‌پرینت استخراج شده است. برای حفظ چرخش و ارتفاع مدل از فایل PcbLib استفاده کنید.
+## Dimensions
 
-[نماد عمومی دوپایه و راهنمای اتصال دستی](../Shared/)
+|Measurement|mm|
+|---|---:|
+|PCB pitch|12.7|
+|STEP lead spacing|12.7|
+|Hole diameter|1.2|
+|Top pad size|2.54 × 2.54|
+|Model wire diameter|0.75|
+|Bend radius at wire center|1|
+|Inside and outside radii|0.625 / 1.375|
+
+The radius describes the model. Check the permitted bend for the actual part. The center radius comes from the toroidal surface.
+
+|Symbol pin|Pad|X (mm)|Y (mm)|
+|---|---|---:|---:|
+|1|1|0|0|
+|2|2|12.7|0|
+
+**Assembly** Both leads pass through the board (THT). Hand or machine assembly suitability is unverified. Wattage comes from the source label. No manufacturer order code is confirmed. Pitch has been checked, but 3D placement in Altium still needs testing.

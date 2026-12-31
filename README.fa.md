@@ -4,9 +4,11 @@
 
 # کتابخانه EDA
 
-مجموعه‌ای از کتابخانه‌های **Altium Designer** و **KiCad** همراه با مدل‌های سه‌بعدی **STEP** با جزئیات بالا (شامل نوشته‌های روی IC ها): نماد شماتیک، فوت‌پرینت و بدنه‌ی سه‌بعدی برای ماژول‌ها، آی‌سی‌ها، کانکتورها، قطعات پسیو و بسیاری قطعات دیگر.
+[از اینجا شروع کنید — اولین قطعه در Altium](Library-Info/README.fa.md)
 
-[راهنمای انتخاب مقاومت‌های محوری](Components/Resistors/) · [شماتیک و حالت‌های نصب ماژول‌ها](Components/Modules/)
+برای تمرین، یک مقاومت را از شماتیک به برد منتقل کنید. برای انتخاب ماژول، تعداد پایه‌ها و جهت نصب را بررسی کنید. فعلاً برای این دو دسته فایل‌های Altium و مدل‌های STEP موجود است. سایر دسته‌ها به‌تدریج تکمیل می‌شوند.
+
+[راهنمای انتخاب مقاومت‌های محوری](Components/Resistors/README.fa.md) · [شماتیک و حالت‌های نصب ماژول‌ها](Components/Modules/README.fa.md)
 
 ---
 
@@ -14,14 +16,14 @@
 
 | پوشه | محتوا |
 |---|---|
-| [`Resistors`](Components/Resistors/) | مقاومت‌ها |
+| [`Resistors`](Components/Resistors/README.fa.md) | مقاومت‌ها |
 | [`Capacitors`](Components/Capacitors/) | خازن‌ها |
 | [`Inductors-Relays-Chokes`](Components/Inductors-Relays-Chokes/) | سلف، رله و چوک |
 | [`Diodes-LEDs`](Components/Diodes-LEDs/) | دیود و LED |
 | [`Transistors`](Components/Transistors/) | ترانزیستور و ماسفت |
 | [`ICs`](Components/ICs/) | آی‌سی‌ها |
 | [`MCUs`](Components/MCUs/) | میکروکنترلرها |
-| [`Modules`](Components/Modules/) | ماژول‌ها (ESP32-WROOM-32U و ...) |
+| [`Modules`](Components/Modules/README.fa.md) | ماژول‌ها (ESP32-WROOM-32U و ...) |
 | [`Connectors`](Components/Connectors/) | کانکتورها |
 | [`Sensors`](Components/Sensors/) | سنسورها |
 | [`Crystals-Oscillators`](Components/Crystals-Oscillators/) | کریستال و اسیلاتور |
@@ -47,7 +49,7 @@
 <div dir="rtl">
 
 - دنبال یک قطعه‌ی مشخص هستید؟ پوشه‌ی [`Components`](Components/) را باز کنید و دسته‌ی آن را انتخاب کنید.
-- می‌خواهید بدانید کتابخانه چطور نصب و استفاده می‌شود؟ به [`Library-Info`](Library-Info/) بروید.
+- می‌خواهید بدانید کتابخانه چطور نصب و استفاده می‌شود؟ به [`Library-Info`](Library-Info/README.fa.md) بروید.
 
 هر قطعه داخل دسته‌ی خودش یک پوشه‌ی جدا دارد:
 
@@ -66,16 +68,9 @@ Components/<Category>/<Part-Name>/
 
 ## دانلود
 
-**روش اول – کتابخانه‌ی کامل (پیشنهادی)**
-همه‌ی قطعات در یک بسته: به صفحه‌ی [**Releases**](https://github.com/africazani/eda-library/releases/latest) بروید و آخرین فایل `.zip` را از بخش *Assets* دانلود کنید. هر نسخه توضیحاتی دارد که می‌گوید چه چیزی اضافه یا تغییر کرده است.
+برای دریافت آخرین فایل‌ها در صفحهٔ اصلی مخزن **Code → Download ZIP** را انتخاب کنید و فایل را از حالت فشرده خارج کنید. برای یک قطعه، صفحهٔ آن را باز کنید و روی پیوند فایل و سپس **Download raw file** بزنید. نماد مشترک مقاومت‌ها را هم بگیرید.
 
-**روش دوم – یک قطعه‌ی مشخص**
-در همین ریپو پوشه‌ی [`Components`](Components/) را باز کنید، قطعه‌ی موردنظر را پیدا کنید و فایل‌هایش را دانلود کنید:
-
-۱. پوشه‌ی قطعه را باز کنید (مثلاً `Components/Modules/ESP32-WROOM-32U_DevKitC-38P/`).
-۲. روی فایل کلیک کنید و دکمه‌ی **Download raw file** را بزنید (یا با *Code → Download ZIP* کل ریپو را دانلود کنید).
-
-مراحل نصب و نکات: [Library-Info](Library-Info/) را ببینید.
+فقط پوشه‌هایی که فایل مرتبط دارند در هر قطعه دیده می‌شوند. [آموزش نصب و رفع اشکال](Library-Info/README.fa.md)
 
 ## لایسنس
 
