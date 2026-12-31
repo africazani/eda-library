@@ -4,6 +4,8 @@
 
 A collection of component libraries for **Altium Designer** and **KiCad**, with detailed **3D STEP models** (including the markings printed on the ICs): schematic symbols, footprints and 3D bodies for modules, ICs, connectors, passives and many other parts.
 
+[Axial resistor dimensions](Components/Resistors/) · [Module symbols and mounting options](Components/Modules/)
+
 ---
 
 ## Categories
@@ -45,7 +47,8 @@ Each part lives in its own folder inside its category:
 
 ```
 Components/<Category>/<Part-Name>/
-├── Altium/    (.SchLib, .PcbLib)
+├── Schematic/ (.SchLib)
+├── Footprint/ (.PcbLib)
 ├── KiCad/     (.kicad_sym, .kicad_mod)
 ├── STEP/      (.step – works in any CAD/EDA tool)
 └── preview.png
@@ -59,7 +62,7 @@ Everything in one package: go to the [**Releases**](https://github.com/africazan
 **Option 2 – A single part**
 Browse the [`Components`](Components/) folder, open the part you need and download its files:
 
-1. Open the part folder (e.g. `Components/Modules/ESP32-WROOM-32U/`).
+1. Open the part folder (e.g. `Components/Modules/ESP32-WROOM-32U_DevKitC-38P/`).
 2. Click a file, then the **Download raw file** button (or use *Code → Download ZIP* to get the whole repository).
 
 Installation steps and notes: see [Library-Info](Library-Info/).

@@ -10,7 +10,8 @@ Every part is provided in as many of these formats as available:
 
 | Folder inside the part | Files | Used by |
 |---|---|---|
-| `Altium/` | `.SchLib`, `.PcbLib` | Altium Designer |
+| `Schematic/` | `.SchLib` | Altium Designer |
+| `Footprint/` | `.PcbLib` | Altium Designer |
 | `KiCad/` | `.kicad_sym`, `.kicad_mod` | KiCad |
 | `STEP/` | `.step` | any CAD / EDA tool |
 

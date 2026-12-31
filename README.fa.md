@@ -6,6 +6,8 @@
 
 مجموعه‌ای از کتابخانه‌های **Altium Designer** و **KiCad** همراه با مدل‌های سه‌بعدی **STEP** با جزئیات بالا (شامل نوشته‌های روی IC ها): نماد شماتیک، فوت‌پرینت و بدنه‌ی سه‌بعدی برای ماژول‌ها، آی‌سی‌ها، کانکتورها، قطعات پسیو و بسیاری قطعات دیگر.
 
+[راهنمای انتخاب مقاومت‌های محوری](Components/Resistors/) · [شماتیک و حالت‌های نصب ماژول‌ها](Components/Modules/)
+
 ---
 
 ## دسته‌بندی‌ها
@@ -53,7 +55,8 @@
 
 ```
 Components/<Category>/<Part-Name>/
-├── Altium/    (.SchLib, .PcbLib)
+├── Schematic/ (.SchLib)
+├── Footprint/ (.PcbLib)
 ├── KiCad/     (.kicad_sym, .kicad_mod)
 ├── STEP/      (.step – works in any CAD/EDA tool)
 └── preview.png
@@ -69,7 +72,7 @@ Components/<Category>/<Part-Name>/
 **روش دوم – یک قطعه‌ی مشخص**
 در همین ریپو پوشه‌ی [`Components`](Components/) را باز کنید، قطعه‌ی موردنظر را پیدا کنید و فایل‌هایش را دانلود کنید:
 
-۱. پوشه‌ی قطعه را باز کنید (مثلاً `Components/Modules/ESP32-WROOM-32U/`).
+۱. پوشه‌ی قطعه را باز کنید (مثلاً `Components/Modules/ESP32-WROOM-32U_DevKitC-38P/`).
 ۲. روی فایل کلیک کنید و دکمه‌ی **Download raw file** را بزنید (یا با *Code → Download ZIP* کل ریپو را دانلود کنید).
 
 مراحل نصب و نکات: [Library-Info](Library-Info/) را ببینید.

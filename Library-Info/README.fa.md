@@ -12,7 +12,8 @@
 
 | پوشه‌ی داخل قطعه | فایل‌ها | مناسب برای |
 |---|---|---|
-| `Altium/` | `.SchLib`، `.PcbLib` | Altium Designer |
+| `Schematic/` | `.SchLib` | Altium Designer |
+| `Footprint/` | `.PcbLib` | Altium Designer |
 | `KiCad/` | `.kicad_sym`، `.kicad_mod` | KiCad |
 | `STEP/` | `.step` | هر نرم‌افزار CAD / EDA |
 

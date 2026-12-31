@@ -1,0 +1,28 @@
+[
+  {
+    "id": "R_Axial_P10.16mm_0.25W",
+    "pattern": "RES_1/4W",
+    "pitch_mm": 10.16,
+    "bend_centerline_mm": 0.5,
+    "wire_mm": 0.6,
+    "drill_mm": 1.016,
+    "pad_width_mm": 2.032,
+    "assembly": "unknown",
+    "mount": "THT",
+    "footprint_sha256": "f55577db27c8e1f89be0cecc14417ceb164f6c6fcbce292928c9cc6ffead9a77",
+    "step_sha256": "c4431080865addd22124c869adaab97ff9365836871460c6beb3d5c3fdcbb3fa"
+  },
+  {
+    "id": "R_Axial_P12.70mm_0.5W",
+    "pattern": "RES_1/2W",
+    "pitch_mm": 12.7,
+    "bend_centerline_mm": 1,
+    "wire_mm": 0.75,
+    "drill_mm": 1.2,
+    "pad_width_mm": 2.54,
+    "assembly": "unknown",
+    "mount": "THT",
+    "footprint_sha256": "19597da915783306c0237c311aae162fd5b415fb577e969bb363ff7372bb2610",
+    "step_sha256": "699c6e0ebf0af095ede88daa5bf97bafb7148bc4ce819615534672e03b212c2d"
+  }
+]
